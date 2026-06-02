@@ -1,0 +1,7 @@
+services:
+  nabla-app:
+    build: .
+    container_name: nabla_marketplace
+    ports:
+      - "80:3000"
+    restart: always
